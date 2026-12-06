@@ -106,6 +106,5 @@ An ESP32-CAM photographs each arriving vehicle, a Python gateway sends the image
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Anupam262005&show_icons=true&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anupam262005&layout=compact&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Anupam262005&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
